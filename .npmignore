@@ -1,0 +1,10 @@
+src/
+scripts/
+node_modules/
+*.tsbuildinfo
+*.log
+.DS_Store
+.git/
+.gitignore
+tsconfig.json
+
